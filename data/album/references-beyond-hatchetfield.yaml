@@ -70,6 +70,17 @@ Artists:
 URLs:
 - https://www.youtube.com/watch?v=CenzjSEkDDA
 ---
+Track: I2I
+Needs Lyrics: true
+Artists:
+- Tevin Campbell
+- Rosie Gaines
+Contributors:
+- Patrick DeRemer
+- Roy Freeland
+URLs:
+- https://open.spotify.com/track/7lPxGs556PD8H3bUd9LzHp
+---
 Track: I'm Not Afraid of Anything
 Needs Lyrics: true
 Artists:
@@ -687,6 +698,13 @@ Contributors:
 URLs:
 - https://open.spotify.com/track/6vZZtivPrtpggT5SSXsYTy
 ---
+Track: Still Fighting It
+Needs Lyrics: true
+Artists:
+- Ben Folds
+URLs:
+- https://open.spotify.com/track/0f9fM6DdpJM79NQ1XbHcjJ
+---
 Track: Talula - BT's Tornado Mix
 Needs Lyrics: true
 Artists:
@@ -695,12 +713,18 @@ Artists:
 URLs:
 - https://open.spotify.com/track/2QcQUTwIq5KYlqcg4UI1a9
 ---
-Track: Still Fighting It
+Track: The Boy Is Mine
 Needs Lyrics: true
 Artists:
-- Ben Folds
+- Brandy
+- Monica
+Contributors:
+- Rodney Jerkins (lyricist, composer)
+- Japhe Tejeda (lyricist, composer)
+- Fred Jerkins III (lyricist, composer)
+- LaShawn Daniels (lyricist, composer)
 URLs:
-- https://open.spotify.com/track/0f9fM6DdpJM79NQ1XbHcjJ
+- https://open.spotify.com/track/6sHsXIJoEN5JpdkGMQDJxt
 ---
 Track: Underappreciated
 Artists:
