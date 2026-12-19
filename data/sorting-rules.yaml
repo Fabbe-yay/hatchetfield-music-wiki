@@ -14,3 +14,8 @@ Message: Sort Further StarKid tracks alphabetically
 Sort Documents: album/further-starkid-tracks.yaml
 By Properties: [name, directory]
 Select Documents Under: Section
+---
+Message: Sort More Hatchetfield Fandom alphabetically
+Sort Documents: album/more-hatchetfield-fandom
+By Properties: [name, directory]
+Select Documents Under: Section

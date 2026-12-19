@@ -8,16 +8,6 @@ Listed on Homepage: false
 ---
 Section: Music for visual arts
 ---
-Track: A Party
-Needs Lyrics: true
-Artists:
-- AnimationEpic
-- Morgan Hesmondhalgh
-Contributors:
-- Brian Koch (Singing as Starfruit)
-URLs:
-- https://open.spotify.com/track/6sDlphioFwjWyPYIlXcXql
----
 Track: Afterlife in The Limelight
 Needs Lyrics: true
 Artists:
@@ -29,16 +19,6 @@ Contributors:
 - Dee Cashin (Singing as Marshmallow)
 URLs:
 - https://www.youtube.com/watch?v=T6cRgVZEIW8
----
-Track: A Whole New World
-Needs Lyrics: true
-Artists:
-- Alan Menken
-- Tim Rice
-- Brad Kane (Singing as Aladdin)
-- Lea Salonga (Singing as Jasmine)
-URLs:
-- https://open.spotify.com/track/5VIfacsWytkcgr7aTt8Tql
 ---
 Track: Belle
 Needs Lyrics: true
@@ -69,6 +49,39 @@ Artists:
 - Jeff Pescetto
 URLs:
 - https://www.youtube.com/watch?v=CenzjSEkDDA
+---
+Track: The Future Is So Yesterday
+Needs Lyrics: true
+Artists:
+- AnimationEpic
+- Benjamin Cross (Composition)
+- Brian Koch (Lyrics)
+Contributors:
+- Joshua Waters (Singing as Steve Cobs)
+- Olivia Ciabattari (Singing)
+- Benjamin Cross (Singing)
+- Taylor Renee Castle (Singing)
+- Lizzy Rose Oliver (Singing)
+- Dane Trent (Singing)
+- Ariana Nicole George (Singing)
+URLs:
+- https://open.spotify.com/track/34eIF9jY1e9Scd6Pa35WfL
+Referenced Tracks:
+- track:the-future-is-so-yesterday-demo
+---
+Track: The Future Is So Yesterday
+Name Detail: Demo
+Directory: the-future-is-so-yesterday-demo
+Always Reference By Directory: true
+Needs Lyrics: true
+Artists:
+- AnimationEpic
+- Benjamin Cross (Composition)
+- Brian Koch (Lyrics)
+Contributors:
+- Joshua Waters (Singing as Steve Cobs)
+URLs:
+- https://www.youtube.com/watch?v=ohT6SXvMIyw&t=218
 ---
 Track: I2I
 Needs Lyrics: true
@@ -174,6 +187,22 @@ Artists:
 URLs:
 - https://open.spotify.com/track/5J4pDyvjRrYfcgHetKjKSj
 ---
+Track: A Party
+Needs Lyrics: true
+Artists:
+- AnimationEpic
+- Morgan Hesmondhalgh
+Contributors:
+- Brian Koch (Singing as Starfruit)
+URLs:
+- https://open.spotify.com/track/6sDlphioFwjWyPYIlXcXql
+---
+Track: The Pink Panther Theme
+URLs:
+- https://open.spotify.com/track/2hZvunBugBIVF8wPDAIA35
+Artists:
+- Henry Mancini
+---
 Track: She Forgot
 Needs Lyrics: true
 Artists:
@@ -225,46 +254,25 @@ Contributors:
 URLs:
 - https://open.spotify.com/track/3gRHW8FzmkY58riXBczC9x
 ---
-Track: The Future Is So Yesterday
+Track: A Whole New World
 Needs Lyrics: true
 Artists:
-- AnimationEpic
-- Benjamin Cross (Composition)
-- Brian Koch (Lyrics)
-Contributors:
-- Joshua Waters (Singing as Steve Cobs)
-- Olivia Ciabattari (Singing)
-- Benjamin Cross (Singing)
-- Taylor Renee Castle (Singing)
-- Lizzy Rose Oliver (Singing)
-- Dane Trent (Singing)
-- Ariana Nicole George (Singing)
+- Alan Menken
+- Tim Rice
+- Brad Kane (Singing as Aladdin)
+- Lea Salonga (Singing as Jasmine)
 URLs:
-- https://open.spotify.com/track/34eIF9jY1e9Scd6Pa35WfL
-Referenced Tracks:
-- track:the-future-is-so-yesterday-demo
----
-Track: The Future Is So Yesterday
-Name Detail: Demo
-Directory: the-future-is-so-yesterday-demo
-Always Reference By Directory: true
-Needs Lyrics: true
-Artists:
-- AnimationEpic
-- Benjamin Cross (Composition)
-- Brian Koch (Lyrics)
-Contributors:
-- Joshua Waters (Singing as Steve Cobs)
-URLs:
-- https://www.youtube.com/watch?v=ohT6SXvMIyw&t=218
----
-Track: The Pink Panther Theme
-URLs:
-- https://open.spotify.com/track/2hZvunBugBIVF8wPDAIA35
-Artists:
-- Henry Mancini
+- https://open.spotify.com/track/5VIfacsWytkcgr7aTt8Tql
 ---
 Section: Traditional music
+---
+Track: The Anacreontic Song
+Needs Lyrics: true
+Artists:
+- John Stafford Smith (Composition)
+- Ralph Tomlinson (Lyrics)
+URLs:
+- https://en.wikipedia.org/wiki/The_Anacreontic_Song
 ---
 Track: Bridal Chorus
 Needs Lyrics: true
@@ -272,6 +280,11 @@ Artists:
 - Richard Wagner
 URLs:
 - https://open.spotify.com/track/6fi9VP6wzT2sWfGYB7ilOH
+---
+Track: The Duckworth Chant
+Needs Lyrics: true
+URLs:
+- https://en.wikipedia.org/wiki/File:DOD_100048037_Fort_Jackson_BCT,_Part_25_cadence.ogv
 ---
 Track: Farewell Song
 Additional Names:
@@ -297,19 +310,6 @@ Artists:
 URLs:
 - https://www.youtube.com/watch?v=JHVlENtR_Is
 ---
-Track: The Anacreontic Song
-Needs Lyrics: true
-Artists:
-- John Stafford Smith (Composition)
-- Ralph Tomlinson (Lyrics)
-URLs:
-- https://en.wikipedia.org/wiki/The_Anacreontic_Song
----
-Track: The Duckworth Chant
-Needs Lyrics: true
-URLs:
-- https://en.wikipedia.org/wiki/File:DOD_100048037_Fort_Jackson_BCT,_Part_25_cadence.ogv
----
 Track: The Star-Spangled Banner
 Artists:
 - Francis Scott Key
@@ -320,13 +320,6 @@ URLs:
 - https://en.wikipedia.org/wiki/The_Star-Spangled_Banner
 ---
 Section: Other music originating outside Hatchetfield
----
-Track: A Little Warm Death
-Needs Lyrics: true
-Artists:
-- Cassandra Wilson
-URLs:
-- https://open.spotify.com/track/70vr5EtpWYXXa6maCiDwl1
 ---
 Track: Aces High
 Needs Lyrics: true
@@ -382,6 +375,19 @@ Artists:
 - Barenaked Ladies
 URLs:
 - https://open.spotify.com/track/48rHdR83jRLdIy449LuumF
+---
+Track: The Boy Is Mine
+Needs Lyrics: true
+Artists:
+- Brandy
+- Monica
+Contributors:
+- Rodney Jerkins (lyricist, composer)
+- Japhe Tejeda (lyricist, composer)
+- Fred Jerkins III (lyricist, composer)
+- LaShawn Daniels (lyricist, composer)
+URLs:
+- https://open.spotify.com/track/6sHsXIJoEN5JpdkGMQDJxt
 ---
 Track: Bring Me To Life
 Needs Lyrics: true
@@ -582,6 +588,13 @@ Artists:
 URLs:
 - https://open.spotify.com/track/1QFNF3quXkux7v4RbWfaaF
 ---
+Track: A Little Warm Death
+Needs Lyrics: true
+Artists:
+- Cassandra Wilson
+URLs:
+- https://open.spotify.com/track/70vr5EtpWYXXa6maCiDwl1
+---
 Track: Mona Lisa
 Needs Lyrics: true
 Artists:
@@ -712,19 +725,6 @@ Artists:
 - Tim Weidner
 URLs:
 - https://open.spotify.com/track/2QcQUTwIq5KYlqcg4UI1a9
----
-Track: The Boy Is Mine
-Needs Lyrics: true
-Artists:
-- Brandy
-- Monica
-Contributors:
-- Rodney Jerkins (lyricist, composer)
-- Japhe Tejeda (lyricist, composer)
-- Fred Jerkins III (lyricist, composer)
-- LaShawn Daniels (lyricist, composer)
-URLs:
-- https://open.spotify.com/track/6sHsXIJoEN5JpdkGMQDJxt
 ---
 Track: Underappreciated
 Artists:
